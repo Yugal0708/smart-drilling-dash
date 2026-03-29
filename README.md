@@ -18,6 +18,10 @@ This repository contains the hardware design, embedded firmware, data processing
 
 ---
 
+
+## Live Demo :- https://smartdrillingaipromachine5000-nzsm7neyklnzhvezhy8245.streamlit.app/
+
+
 ## 🔧 System Architecture
 
 The system is organized into four main layers:
