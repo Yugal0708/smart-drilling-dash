@@ -1,6 +1,6 @@
 # Smart Drilling AI Pro Machine 5000
 
-Smart Drilling AI Pro Machine 5000 is an intelligent, IoT- and AI-enabled drilling system for industrial, mining, and geological applications. It combines multi-sensor monitoring, edge control, and data analytics to make drilling safer, more efficient, and more predictable.
+Smart Drilling AI Pro Machine 5000 is an intelligent, IoT- and AI-enabled drilling system for industrial, mining, and geological applications. It combines multi-sensor monitoring, edge control, and data analytics to make drilling safer, more efficient, and more predictable...
 
 ---
 
