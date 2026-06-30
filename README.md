@@ -51,7 +51,7 @@ A typical data path looks like:
 
 ---
 
-## 🧩 Hardware Overview
+## 🧩 Hardware Overview..
 
 ### Controllers
 
