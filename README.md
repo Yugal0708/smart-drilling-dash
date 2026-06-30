@@ -157,7 +157,7 @@ A typical data path looks like:
 
 ---
 
-## 🔄 Data Flow
+## 🔄 Data Flow..
 
 1. **Sensor Acquisition:**  
    Microcontroller samples analog/digital sensors at a defined rate.
