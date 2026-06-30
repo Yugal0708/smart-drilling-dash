@@ -183,7 +183,7 @@ A typical data path looks like:
 - Overcurrent and overtemperature monitoring on motors and electronics.  
 - Vibration and torque monitoring to detect drill jamming or tool breakage.  
 - Automatic shutdown or slowdown when unsafe conditions are detected.  
-- Logging of all safety events for diagnostics and improvement.
+- Logging of all safety events for diagnostics and improvement..
 
 ---
 
